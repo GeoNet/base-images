@@ -5,13 +5,13 @@ docker.io:
     grafana/grafana-oss: ">= 11.1.0"
     grafana/grafana: ">= 12.4.0"
   images-by-tag-regex:
-    golang: ^1\.2[5|6](\.[0-9]+)?-alpine3\.2[2|3]$
+    golang: ^1\.2[56](\.[0-9]+)?-alpine3\.2[3-5]$
   images:
     alpine:
+      - '3.25'
+      - '3.24'
       - '3.23'
       - '3.22'
-      - '3.21'
-      - '3.20'
     almalinux:
       - '8.10'
       - '8.10-minimal'
